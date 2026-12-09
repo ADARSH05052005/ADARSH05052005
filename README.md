@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Adarsh Singh</h1>
 
 <h3 align="center">
-AI Engineer in Progress • Generative AI • LLMs • AI Agents
+software Engineer in Progress • Generative AI • LLMs • AI Agents
 </h3>
 
 <p align="center">
@@ -29,7 +29,7 @@ AI Engineer in Progress • Generative AI • LLMs • AI Agents
 
 ## 🧠 About Me
 
-I'm an **AI Engineer in progress** focused on learning how to build practical, reliable AI systems.
+I'm an **software Engineer in progress** focused on learning how to build practical, reliable AI systems.
 
 My current journey is centered around:
 
@@ -143,17 +143,6 @@ An AI-focused finance project exploring intelligent financial assistance.
 
 <td width="50%" valign="top">
 
-### 🇯🇵 IndoSensei
-
-An AI-powered Japanese language learning platform I'm exploring as a future AI product.
-
-<b>Coming Soon 🚀</b>
-
-</td>
-</tr>
-</table>
-
----
 
 ## 🛠️ Tech Stack
 
