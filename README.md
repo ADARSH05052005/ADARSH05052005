@@ -48,7 +48,7 @@ My goal is to understand the complete AI engineering lifecycle:
 
 ---
 
-## 🚀 My AI Engineering Journey
+## 🚀 My Engineering Journey in which currently i am 
 
 <p align="center">
   <img src="https://img.shields.io/badge/01-Python%20%26%20DSA-blue?style=for-the-badge" alt="Python and DSA"/>
@@ -142,6 +142,13 @@ An AI-focused finance project exploring intelligent financial assistance.
 </td>
 
 <td width="50%" valign="top">
+
+
+
+
+
+
+
 
 
 ## 🛠️ Tech Stack
