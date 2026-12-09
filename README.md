@@ -50,6 +50,16 @@ Programming Languages
 </p>Databases, Cloud & Tools
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,github,aws,postman" alt="PostgreSQL, MySQL, Docker, Git, GitHub, AWS, Postman">
+</p>🇯🇵 Japanese Language Journey
+<p align="center">
+  <img src="https://img.shields.io/badge/JLPT-N5%20CERTIFIED-2E8B57?style=for-the-badge&logo=bookstack&logoColor=white" alt="JLPT N5 Certified">
+  <img src="https://img.shields.io/badge/日本語-日本語学習中-BC002D?style=for-the-badge" alt="Learning Japanese">
+</p><p align="center">
+  <strong>日本語を勉強しています！</strong><br>
+  I have successfully passed the <strong>JLPT N5</strong> and earned my certificate.
+</p><p align="center">
+  <b>次の目標：JLPT N4 🎯</b><br>
+  <sub>My next goal is to continue improving my Japanese language skills.</sub>
 </p>📊 GitHub Analytics
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ADARSH05052005&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true" alt="GitHub Stats">
@@ -77,4 +87,3 @@ Programming Languages
 </p>⚡ Beyond Code
 I enjoy sketching ✏️ and exploring creative ways to turn ideas into digital products.
 <p align="center"><b>Building • Learning • Creating 💻</b></p>
-
